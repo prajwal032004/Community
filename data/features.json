@@ -1,0 +1,28 @@
+{
+    "features": [
+        {
+            "id": 1,
+            "title": "Idea & Analysis",
+            "description": "Praesent tincidunt congue est ut hendrerit. Pellentesque et eros sit amet ipsum venenatis.",
+            "icon": "bulb-outline"
+        },
+        {
+            "id": 2,
+            "title": "Designing",
+            "description": "Praesent tincidunt congue est ut hendrerit. Pellentesque et eros sit amet ipsum venenatis.",
+            "icon": "color-palette-outline"
+        },
+        {
+            "id": 3,
+            "title": "Development",
+            "description": "Praesent tincidunt congue est ut hendrerit. Pellentesque et eros sit amet ipsum venenatis.",
+            "icon": "code-slash-outline"
+        },
+        {
+            "id": 4,
+            "title": "Testing & Launching",
+            "description": "Praesent tincidunt congue est ut hendrerit. Pellentesque et eros sit amet ipsum venenatis.",
+            "icon": "rocket-outline"
+        }
+    ]
+}

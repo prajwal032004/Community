@@ -1,0 +1,22 @@
+{
+    "faq": {
+        "title": "Frequently Asked Questions",
+        "content": "Here are some frequently asked questions about our services."
+    },
+    "portfolio": {
+        "title": "Our Portfolio",
+        "content": "Explore our amazing portfolio of projects."
+    },
+    "privacy": {
+        "title": "Privacy Policy",
+        "content": "Your privacy is important to us. This policy explains how we handle your data."
+    },
+    "terms": {
+        "title": "Terms & Conditions",
+        "content": "By using our services, you agree to these terms and conditions."
+    },
+    "support": {
+        "title": "Support",
+        "content": "Need help? Contact our support team for assistance."
+    }
+}

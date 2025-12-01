@@ -1,0 +1,17 @@
+{
+    "hero": {
+        "subtitle": "We Are Product Designer From UK",
+        "title": "We Design Interfaces That Users Love",
+        "description": "Morbi sed lacus nec risus finibus feugiat et fermentum nibh. Pellentesque vitae ante at elit fringilla ac at purus."
+    },
+    "about": {
+        "title": "Why Our Agency",
+        "description1": "In dictum aliquam turpis lacinia iaculis. Fusce vel malesuada magna. Nulla vel maximus risus. Donec volutpat metus lacinia risus accumsan, ac bibendum libero efficitur.",
+        "description2": "Praesent rhoncus commodo tortor, id pulvinar nisl blandit at. Nulla facilisi. Quisque turpis ante, vehicula condimentum arcu.",
+        "stats": {
+            "clients": 9875,
+            "projects": 7894,
+            "years": 65
+        }
+    }
+}

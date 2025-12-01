@@ -1,0 +1,34 @@
+{
+    "services": [
+        {
+            "id": 1,
+            "title": "Strategy & Research",
+            "description": "Mauris ut felis malesuada eros varius tristique a at orci. Nulla vulputate, leo sit amet rhoncus suscipit, enim ex venenatis ipsum, et porttitor.",
+            "icon": "telescope-outline"
+        },
+        {
+            "id": 2,
+            "title": "Web Development",
+            "description": "Mauris ut felis malesuada eros varius tristique a at orci. Nulla vulputate, leo sit amet rhoncus suscipit, enim ex venenatis ipsum, et porttitor.",
+            "icon": "desktop-outline"
+        },
+        {
+            "id": 3,
+            "title": "Web Solution",
+            "description": "Mauris ut felis malesuada eros varius tristique a at orci. Nulla vulputate, leo sit amet rhoncus suscipit, enim ex venenatis ipsum, et porttitor.",
+            "icon": "globe-outline"
+        },
+        {
+            "id": 4,
+            "title": "Digital Marketing",
+            "description": "Comprehensive digital marketing solutions to boost your online presence and reach your target audience effectively.",
+            "icon": "trending-up-outline"
+        },
+        {
+            "id": 5,
+            "title": "App Design",
+            "description": "Beautiful and functional mobile app designs that provide excellent user experience across all platforms.",
+            "icon": "phone-portrait-outline"
+        }
+    ]
+}

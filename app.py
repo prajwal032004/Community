@@ -495,12 +495,16 @@ def share_post(post_id):
 
     return jsonify({'success': False, 'error': 'Post not found'})
 
-# Admin Routes
 @app.route('/admin/login', methods=['GET', 'POST'])
 def admin_login():
     if request.method == 'POST':
         username = request.form.get('username')
         password = request.form.get('password')
+
+        # Add validation to ensure password is not None
+        if not username or not password:
+            flash('Username and password are required.', 'error')
+            return render_template('admin/login.html')
 
         if username == ADMIN_USERNAME and check_password_hash(ADMIN_PASSWORD_HASH, password):
             session['admin_logged_in'] = True

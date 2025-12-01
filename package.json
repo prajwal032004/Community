@@ -1,0 +1,29 @@
+{
+  "name": "community-website",
+  "version": "1.0.0",
+  "description": "A Flask-based community website with admin panel",
+  "main": "app.py",
+  "scripts": {
+    "start": "python app.py",
+    "dev": "python app.py",
+    "test": "pytest",
+    "lint": "pylint api app.py"
+  },
+  "keywords": [
+    "flask",
+    "website",
+    "cms",
+    "admin-panel",
+    "python"
+  ],
+  "author": "",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": ""
+  },
+  "engines": {
+    "node": ">=14.0.0",
+    "python": ">=3.8.0"
+  }
+}

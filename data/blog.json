@@ -1,0 +1,22 @@
+{
+    "posts": [
+        {
+            "id": 1,
+            "title": "Vestibulum massa arcu, consectetu pellentesque scelerisque",
+            "content": "Sed quis sagittis velit. Aliquam velit eros, bibendum ut massa et, consequat laoreet erat nam ac imperdiet.",
+            "date": "2024-03-07",
+            "image": "/static/images/blog-1.jpg",
+            "comments": [],
+            "shares": 0
+        },
+        {
+            "id": 2,
+            "title": "Quisque egestas iaculis felis eget placerat ut pulvinar mi",
+            "content": "Sed quis sagittis velit. Aliquam velit eros, bibendum ut massa et, consequat laoreet erat nam ac imperdiet.",
+            "date": "2024-03-07",
+            "image": "/static/images/blog-2.jpg",
+            "comments": [],
+            "shares": 0
+        }
+    ]
+}

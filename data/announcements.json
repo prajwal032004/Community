@@ -1,0 +1,14 @@
+{
+    "announcements": [
+        {
+            "id": 1,
+            "message": "🎉 New service launched! Check out our Digital Marketing packages.",
+            "link": "/services/digital-marketing",
+            "link_text": "Learn More",
+            "type": "info",
+            "is_active": true,
+            "created_date": "2024-03-07",
+            "display_order": 1
+        }
+    ]
+}
